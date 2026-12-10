@@ -14,6 +14,13 @@ import workspaceRoutes from "./routes/workspace.routes.js";
 import { authenticateToken } from "./middleware/auth.middleware.js";
 
 const app = express();
+app.use(cors({
+  origin: [
+    "https://client-pulse-dusky.vercel.app"
+  ],
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
 const defaultJsonParser = express.json({ limit: "10kb" });
 const meetingNotesJsonParser = express.json({ limit: "64kb" });
