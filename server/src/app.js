@@ -1,4 +1,5 @@
 import express from "express";
+import cors from "cors";
 import authRoutes from "./routes/auth.routes.js";
 import activityRoutes from "./routes/activity.routes.js";
 import clientRoutes from "./routes/client.routes.js";
